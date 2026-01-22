@@ -1,0 +1,14 @@
+/* Add any global styles here that you want to apply across your entire app */
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  /* This ensures the background color matches your theme even outside of Vuetify components */
+  background-color: #f5fafd;
+}
